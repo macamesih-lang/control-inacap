@@ -1,0 +1,79 @@
+Inicio de archivo de logs inseguro
+Intento fallido de acceso
+Intento fallido de acceso
+Ingreso exitoso: 11111111-1 - Administrador
+[2026-07-14 19:28:30] [WARNING] Intento fallido de acceso
+[2026-07-14 19:28:39] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-14 19:37:25] [INFO] Cierre de sesión administrador 11111111-1
+[2026-07-14 19:37:46] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-14 19:39:44] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-14 19:41:49] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-14 19:43:06] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-14 19:43:55] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-14 19:45:33] [WARNING] Intento fallido de acceso
+[2026-07-14 19:45:49] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-14 20:19:12] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-14 20:21:37] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-14 20:24:22] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-14 20:28:19] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-16 17:20:32] [WARNING] Intento fallido de acceso
+[2026-07-16 17:20:54] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-18 10:16:34] [WARNING] Intento fallido de acceso
+[2026-07-18 10:16:40] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-18 10:20:01] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-18 10:23:07] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-18 10:29:13] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-18 10:57:47] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-19 09:25:18] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-19 09:40:24] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-19 09:44:06] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-19 09:47:12] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-19 09:50:00] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-19 09:52:37] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-19 09:55:17] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-19 10:06:05] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-19 10:08:11] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-19 10:10:16] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-19 10:10:48] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-19 10:11:55] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-19 10:23:32] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-19 10:24:26] [INFO] Cierre de sesión administrador 11111111-1
+[2026-07-19 10:24:38] [INFO] Ingreso exitoso 22222222-2 - Doctor
+[2026-07-19 10:30:34] [INFO] Ingreso exitoso 22222222-2 - Doctor
+[2026-07-19 10:31:01] [INFO] Ingreso exitoso 22222222-2 - Doctor
+[2026-07-19 10:33:10] [INFO] Ingreso exitoso 22222222-2 - Doctor
+[2026-07-19 11:14:32] [INFO] Ingreso exitoso 22222222-2 - Doctor
+[2026-07-19 11:15:08] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-19 11:15:10] [INFO] Cierre de sesión administrador 11111111-1
+[2026-07-19 11:15:23] [INFO] Ingreso exitoso 22222222-2 - Doctor
+[2026-07-19 11:21:22] [INFO] Ingreso exitoso 22222222-2 - Doctor
+[2026-07-19 11:26:09] [INFO] Ingreso exitoso 22222222-2 - Doctor
+[2026-07-19 11:27:10] [INFO] Ingreso exitoso 22222222-2 - Doctor
+[2026-07-19 11:29:41] [INFO] Ingreso exitoso 22222222-2 - Doctor
+[2026-07-19 11:34:50] [WARNING] Intento fallido de acceso
+[2026-07-19 11:39:17] [WARNING] Intento fallido de acceso
+[2026-07-19 11:39:28] [INFO] Ingreso exitoso 22222222-2 - Doctor
+[2026-07-19 11:40:15] [INFO] Ingreso exitoso 22222222-2 - Doctor
+[2026-07-19 11:54:42] [INFO] Ingreso exitoso 22222222-2 - Doctor
+[2026-07-19 11:55:55] [WARNING] Intento fallido de acceso
+[2026-07-19 11:56:11] [INFO] Ingreso exitoso 22222222-2 - Doctor
+[2026-07-19 12:00:28] [INFO] Ingreso exitoso 22222222-2 - Doctor
+[2026-07-19 12:07:44] [INFO] Ingreso exitoso 22222222-2 - Doctor
+[2026-07-19 12:14:37] [INFO] Cierre de sesión doctor 22222222-2
+[2026-07-19 12:14:45] [INFO] Cierre de sesión doctor 22222222-2
+[2026-07-19 12:15:56] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-19 12:16:00] [INFO] Cierre de sesión administrador 11111111-1
+[2026-07-19 20:04:09] [INFO] Ingreso exitoso 22222222-2 - Doctor
+[2026-07-19 20:04:12] [INFO] Cierre de sesión doctor 22222222-2
+[2026-07-19 20:10:51] [INFO] Ingreso exitoso 22222222-2 - Doctor
+[2026-07-19 20:12:14] [WARNING] Intento fallido de acceso
+[2026-07-19 20:12:25] [WARNING] Intento fallido de acceso
+[2026-07-19 20:12:36] [WARNING] Intento fallido de acceso
+[2026-07-19 20:12:44] [WARNING] Intento fallido de acceso
+[2026-07-19 20:13:01] [WARNING] Intento fallido de acceso
+[2026-07-19 20:13:12] [WARNING] Intento fallido de acceso
+[2026-07-19 20:13:35] [WARNING] Intento fallido de acceso
+[2026-07-19 20:14:07] [WARNING] Intento fallido de acceso
+[2026-07-19 20:15:24] [INFO] Ingreso exitoso 11111111-1 - Administrador
+[2026-07-19 20:15:26] [INFO] Cierre de sesión administrador 11111111-1
+[2026-07-19 20:15:51] [INFO] Ingreso exitoso 22222222-2 - Doctor
